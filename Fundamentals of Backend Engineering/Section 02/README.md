@@ -1,23 +1,28 @@
-# Section 02: Backend Communication Design Patterns.
+# Section 02: Backend Communication Design Patterns. ✅
 
 Backend Communication Design Patterns.
 
 # What I Learned.
 
-# Backend Communication Design Patterns Intro.  
+# Backend Communication Design Patterns Intro. ✅
 
 - There is multiple different **be patterns**, **repeating** again and again. 
 
-# Request Response.  
+# Request Response. ✅
 
 <div align="center">
-    <img width="600px" alt="Backend course!" src="Request_And_Reponse_Intro.PNG" style="width:890px" >
+    <img
+    alt="Backend course!" 
+    src="Request_And_Reponse_Intro.PNG" 
+    style="width:890px" 
+    />
 </div>
 
 1. The most **famous** and **popular** patter.
     - There is **request** and **response**!
 
-<div align="center">
+<div 
+align="center"/>
     <img alt="Backend course!" src="Request_And_Response_Model.PNG" style="width:690px">
 </div>
 
@@ -34,12 +39,16 @@ Backend Communication Design Patterns.
 
 > [!NOTE]
 > 📖 Where does the **serialization** and **deserialization** come to place, in example of the **JSON**? 📖
->    - In the step, **processing the request**. The `3` step!
+>    - In the step, **processing the request**. The **third** step!
 >        -  The **deserialization** is 💲💲**EXPENSIVE**💲💲!
 >            - Example, the **XML** is heavy on processing!
 
-<div align="center">
-    <img alt="Backend course!" src="Where_Are_Request_And_Response_Pattern_Used.PNG" >
+<div 
+align="center"/>
+    <img 
+    alt="Backend course!" 
+    src="Where_Are_Request_And_Response_Pattern_Used.PNG" 
+    />
 </div>
 
 1. **HTTP**, **DNS** ... are **request and response** protocols.    
@@ -126,10 +135,15 @@ Backend Communication Design Patterns.
     <img alt="Backend course!" src="Curl_Processing.gif" >
 </div>
 
-# Synchronous vs Asynchronous workloads.  
+# Synchronous vs Asynchronous workloads. ✅
 
-<div align="center">
-    <img alt="Backend course!" src="Asynchronous_And_Arsynchronous_Intro.PNG" style="width:890px" >
+<div 
+align="center"/>
+    <img 
+    alt="Backend course!" 
+    src="Asynchronous_And_Arsynchronous_Intro.PNG" 
+    style="width:890px" 
+    />
 </div>
 
 - **Async** is the term is **not** in same wave length!
@@ -212,10 +226,13 @@ Backend Communication Design Patterns.
 5. todo.
 6. todo.
 
-# Push.
+# Push. ✅
 
 <div align="center">
-    <img alt="Backend course!" src="Push_Model_Intro.PNG">
+    <img 
+    alt="Backend course!" 
+    src="Push_Model_Intro.PNG"
+    />
 </div>
 
 1. If you want to be fast as possible use, then you can think of using **PUSH**!
@@ -266,8 +283,13 @@ Backend Communication Design Patterns.
 
 - For this example we will test with **WebSocket** server and connecting:
 
-<div align="center">
-    <img alt="Backend course!" width="600" src="webSocketTesting.PNG">
+<div 
+align="center"/>
+    <img 
+    alt="Backend course!" 
+    width="600" 
+    src="webSocketTesting.PNG"
+    />
 </div>
 
 
@@ -405,7 +427,7 @@ connections.forEach (c=> c.send(`User${connection.socket.remotePort} just connec
 
 - Finnish this one. The testing part.
 
-# Polling.  
+# Polling. ✅
 
 > **Short polling**, is going to make constant nagging **"is this job done"**, **"is this job done"**. This takes very **less** time to poll!
 
@@ -430,8 +452,12 @@ connections.forEach (c=> c.send(`User${connection.socket.remotePort} just connec
             - Save it to **memory**.
 2. **Client** can use the `handle` for **POLL**:in the **status** from the server!
 
-<div align="center">
-    <img alt="Backend course!" src="shortPollingModel.PNG">
+<div 
+align="center"/>
+    <img 
+    alt="Backend course!" 
+    src="shortPollingModel.PNG"
+    />
 </div>
 
 1. **Client** makes request, the **Server immediately** answers with the **handle** to be requested.
@@ -551,7 +577,7 @@ function updateJob(jobId, prg) {
 > [!IMPORTANT]  
 > ❗ Only downside to this was the **networking** cost! ❗
 
-# Long Polling.  
+# Long Polling. ✅  
 
 <div align="center">
     <img alt="Backend course!" src="longPollingCaption.PNG" style="width:690px">
@@ -665,12 +691,12 @@ async function checkJobComplete(jobId) {
 
 2. Client will get the result as soon as the **server** is ready.
 
-# Server Sent Events.  
+# Server Sent Events. ✅
 
-# Publish Subscribe (Pub/Sub).  
+# Publish Subscribe (Pub/Sub). ✅
 
-# Multiplexing vs Demultiplexing (h2 proxying vs Connection Pooling).  
+# Multiplexing vs Demultiplexing (h2 proxying vs Connection Pooling). ✅
 
-# Stateful vs Stateless.  
+# Stateful vs Stateless. ✅
 
-# Sidecar Pattern.  
+# Sidecar Pattern. ✅
